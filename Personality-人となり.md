@@ -14,13 +14,13 @@
 
 | 幸せは脳内物質と密接に関係しており、欲求とも関係している | 幸せは経済的な余裕も必要である |
 | ------- | ------- |
-| ![脳科学的な幸せについて](../images/Neuroscientific-Happiness.png)<br />https://speakerdeck.com/yoshikouki/lu-er-dao-da-xue-fa-wen-xue-bu-jiang-yi-kiyarialun?slide=47 | ![幸せと金融資産について](../images/Happiness-and-Financial-Assets.png)<br />https://speakerdeck.com/yoshikouki/lu-er-dao-da-xue-fa-wen-xue-bu-jiang-yi-kiyarialun?slide=48 |
+| ![脳科学的な幸せについて](https://github.com/yoshikouki/yoshikouki/assets/53972292/345ede8a-79cf-4c4a-b2f0-9ade2c5b5595)<br />https://speakerdeck.com/yoshikouki/lu-er-dao-da-xue-fa-wen-xue-bu-jiang-yi-kiyarialun?slide=47 | ![幸せと金融資産について](https://github.com/yoshikouki/yoshikouki/assets/53972292/ff4f76eb-287e-4dba-bb00-c62a1d336152)<br />https://speakerdeck.com/yoshikouki/lu-er-dao-da-xue-fa-wen-xue-bu-jiang-yi-kiyarialun?slide=48 |
 
 ## Value 価値基準、行動指針
 
 - 心身の健康を優先する。人間は思ったより弱い
 - 子供との時間はすぐに少なくなる。可能な限り子供との時間を大切にする
-  ![年齢と誰と過ごすのかの推移](../images/who_americans_spend_their_time_with_by_age.png)
+  ![年齢と誰と過ごすのかの推移](https://github.com/yoshikouki/yoshikouki/assets/53972292/8eb9a2c1-7472-4f60-afd5-839685c6801f)
   https://ourworldindata.org/time-with-others-lifetime
 - 手の届く範囲の人に貢献したい
 - 手の届く範囲を広げたい
@@ -54,7 +54,7 @@ WIP
 
 | 2023/1 | 2022/2 |
 | ------- | ------- |
-| ![2023/01に16Personalitiesを診断した結果](../images/16Personalities-2023-01-06.png) | ![2022/02に16Personalitiesを診断した結果](../images/16Personalities-2022-02-17.png) |
+| ![image](https://github.com/yoshikouki/yoshikouki/assets/53972292/f0fe4a13-c0ec-4e94-a19c-7b1101075d76) | ![image](https://github.com/yoshikouki/yoshikouki/assets/53972292/3d1df554-425c-4738-b59f-33319767fc35) |
 
 ## ストレングスファインダー
 

@@ -1,3 +1,5 @@
+> ℹ️ このページは [yoshikouki.com/about/career](https://yoshikouki.com/about/career) に移動しました。
+
 ## 概要
 
 - 2020年 6月 (当時29才)、GMOペパボ株式会社の Web アプリケーションエンジニアへ未経験転職した

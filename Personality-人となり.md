@@ -1,3 +1,5 @@
+> ℹ️ このページは [yoshikouki.com/about/personality](https://yoshikouki.com/about/personality) に移動しました。
+
 ## 注意事項
 
 - この資料は、私自身が変更時点で公開しても良いだろうと考えている情報を元に、一個人について言語化を図っています

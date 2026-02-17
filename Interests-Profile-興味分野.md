@@ -1,3 +1,5 @@
+> ℹ️ このページは [yoshikouki.com/about/interests](https://yoshikouki.com/about/interests) に移動しました。
+
 ## やりたい仕事
 
 - フィットジャーニーにおける CPF, PSF, SPF など、PMF 前のステージのプロダクト開発
